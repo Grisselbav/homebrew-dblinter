@@ -10,8 +10,8 @@ class Dblinter < Formula
   end
 
   bottle do
-    root_url "https://github.com/Grisselbav/homebrew-dblinter/releases/download/dblinter-1.13.0"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe: "470d58e21a7fb9e371fcc37f381606b16c3a9d457588ef042c021b0c46c86a87"
+    root_url "https://github.com/Grisselbav/homebrew-dblinter/releases/download/dblinter-1.14.0"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe: "cc0ebc4734f3d51162452f7565d34c4213c405be2b6190df0f20031f98fe4f66"
   end
 
   def install
