@@ -1,8 +1,8 @@
 class Dblinter < Formula
   desc "Code analysis and SQL-based testing for APEXlang, PL/SQL, PL/pgSQL and SQL"
   homepage "https://grisselbav.github.io/dbLinter/"
-  url "https://github.com/Grisselbav/dbLinter/releases/download/v1.13.0/dblinter-1.13.0.zip"
-  sha256 "63239498349b22220228868124a7c546af9ce476c837cd06f34f204f68c861c6"
+  url "https://github.com/Grisselbav/dbLinter/releases/download/v1.14.0/dblinter-1.14.0.zip"
+  sha256 "6db3774a9c2339530d808f276f73bd6875980251f034faac3e19092706eae6d8"
 
   livecheck do
     url :stable
